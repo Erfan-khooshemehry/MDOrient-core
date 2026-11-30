@@ -1,0 +1,31 @@
+{
+  "name": "@bidimd/core",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": [
+    "src/"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+
+    
+    "benchmark:core": "node scripts/benchmark.mjs"
+  },
+  "dependencies": {
+    "bidi-shaper": "0.1.2",
+    "remark-frontmatter": "5.0.0",
+    "remark-gfm": "4.0.1",
+    "remark-math-extended": "6.1.1",
+    "remark-parse": "11.0.0",
+    "unicode-segmenter": "0.17.3",
+    "unified": "11.0.5"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
